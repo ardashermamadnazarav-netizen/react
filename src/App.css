@@ -1,0 +1,29 @@
+
+.svetofor {
+  background-color: #333;
+  width: 100px;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+
+.krug {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  opacity: 0.3; 
+}
+
+
+.red { background-color: #ff3b30; }
+.yellow { background-color: #ffcc00; }
+.green { background-color: #4cd964; }
+
+
+.krug.active {
+  opacity: 1;
+}
